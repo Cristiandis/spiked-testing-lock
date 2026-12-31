@@ -1,19 +1,19 @@
 {
-  "release": 1,
-  "version_name": "2.750.2046",
-  "version_code": 25104,
-  "base_url": "https://github.com/Roblox-DeployHistory-Updates/android-runner/releases/download/25104/",
-  "lib_sha256": "5249f241dcc63dc2ea573355ec3a1526a694a84206d2ab2a39ef489d5e44bf28",
+  "release": 2,
+  "version_name": "2.751.1608",
+  "version_code": 27600,
+  "base_url": "https://github.com/Roblox-DeployHistory-Updates/android-runner/releases/download/27600/",
+  "lib_sha256": "d6859b2798fdd2c12f14ba45bfc7f4b2adcb2cd8bd4abe8b00370ed30c501a2e",
   "archives": [
     {
-      "name": "com.roblox.client-25104.apk",
-      "size": 103210402,
-      "sha256": "e846f04642a3f5dfd5d386425b644bf5845d11d13eba3cc4886a7396af71d115"
+      "name": "com.roblox.client-27600.apk",
+      "size": 85111392,
+      "sha256": "e27b32822a81504af7df66906a1b60b20181ee4ece0ca6d62d2401e6f610262a"
     },
     {
-      "name": "com.roblox.client-config.arm64_v8a-25104.apk",
-      "size": 51442674,
-      "sha256": "4ff0fa5d726200517ad8519fe141015014ef85d3477a198bcf0b7b8f327a4dea"
+      "name": "com.roblox.client-config.arm64_v8a-27600.apk",
+      "size": 51975154,
+      "sha256": "392af002ccae43d8403d8726cb5b38998cc64d4dd251aa6b236de9c4d12b2e4e"
     }
   ]
 }
